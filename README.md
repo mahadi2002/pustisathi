@@ -1,5 +1,8 @@
 # PustiSathi (পুষ্টিসাথী)
 
+
+<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/pustisathi.svg" width="100%" alt="পুষ্টিসাথী: enter body profile → set your budget → get a diet plan → track daily intake"/>
+
 Bangla nutrition app: a free BMI/calorie estimate, then a personalized
 daily diet plan matched to body profile, budget, and local food
 availability — plus a patient↔nutritionist matching and messaging loop for
